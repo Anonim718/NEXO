@@ -14,7 +14,7 @@ Python 3.10+:
 python -m nexo_arm
 python -m pytest software/test_arm_sim.py
 ```
-O primeiro comando aceita um objeto JSON por linha; exemplos: `{"action":"status"}`, `{"action":"reset"}`, `{"action":"move","axis":0,"angle":45}`, `{"action":"stop"}`. A simulação começa bloqueada e não tem acesso a dispositivos físicos.
+O primeiro comando aceita um objeto JSON por linha; exemplos: `{"action":"status"}`, `{"action":"distance","cm":100}`, `{"action":"reset"}`, `{"action":"move","axis":0,"angle":45}`, `{"action":"stop"}`. A simulação começa bloqueada e não tem acesso a dispositivos físicos.
 
 ## Organização
 - `nexo_arm/`: integração virtual atual
